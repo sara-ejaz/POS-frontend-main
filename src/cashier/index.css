@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-blue: #0ea5e9;
+  --color-primary-blue-hover: #0284c7;
+  --color-light-gray: #f8fafc;
+  --color-border-gray: #e2e8f0;
+  --color-text-dark: #334155;
+  --color-text-muted: #64748b;
+  --color-green-indicator: #22c55e;
+  --color-red-danger: #ef4444;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-light-gray);
+    color: var(--color-text-dark);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow: hidden; /* App takes full screen, parts will scroll individually */
+  }
+}
+
+/* Custom scrollbar for better look in POS */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

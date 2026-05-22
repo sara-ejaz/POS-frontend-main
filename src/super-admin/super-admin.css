@@ -1,0 +1,4 @@
+/* Super Admin — matches the rest of POS (white/red/gray Tailwind-based style).
+   This file only handles the login page split layout and a few helpers
+   that can't be done cleanly inline. Everything else uses Tailwind. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
